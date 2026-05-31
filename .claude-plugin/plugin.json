@@ -1,0 +1,8 @@
+{
+  "name": "runpod",
+  "version": "0.1.1",
+  "description": "Manage RunPod GPU instances, serverless jobs, and monitor spend directly from Cowork.",
+  "author": {
+    "name": "ASSINOV Global"
+  }
+}
