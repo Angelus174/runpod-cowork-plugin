@@ -1,7 +1,6 @@
 # RunPod Plugin for Claude Cowork
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Claude Cowork](https://img.shields.io/badge/Claude-Cowork-blue)](https://claude.ai)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Claude Cowork](https://img.shields.io/badge/Claude-Cowork-blue)](https://claude.ai) [![Download](https://img.shields.io/github/v/release/Angelus174/runpod-cowork-plugin)](https://github.com/Angelus174/runpod-cowork-plugin/releases/latest)
 
 Manage your RunPod GPU infrastructure directly from Claude Cowork — pods, serverless jobs, and spend monitoring.
 
